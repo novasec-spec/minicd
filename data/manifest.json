@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "tokenizer": {
+    "vocab_size": 4096,
+    "eos_id": 0
+  },
+  "tokenized": [
+    "1a34ab4485422e0b",
+    "63220139cc2835f7"
+  ],
+  "shards": [
+    {
+      "file": "train_00000.bin",
+      "split": "train",
+      "tokens": 8400742,
+      "source": "1a34ab4485422e0b"
+    },
+    {
+      "file": "val_00000.bin",
+      "split": "val",
+      "tokens": 85321,
+      "source": "1a34ab4485422e0b"
+    },
+    {
+      "file": "train_00001.bin",
+      "split": "train",
+      "tokens": 10000000,
+      "source": "63220139cc2835f7"
+    },
+    {
+      "file": "train_00002.bin",
+      "split": "train",
+      "tokens": 7312877,
+      "source": "63220139cc2835f7"
+    },
+    {
+      "file": "val_00001.bin",
+      "split": "val",
+      "tokens": 177154,
+      "source": "63220139cc2835f7"
+    }
+  ]
+}
